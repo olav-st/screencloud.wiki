@@ -7,7 +7,7 @@ To compile ScreenCloud on Ubuntu, follow these instructions:
     
 2. Pull the ScreenCloud source code from github: <br/>
     `git clone https://github.com/olav-st/screencloud.git` <br/>
-    `cd screencloud-app`
+    `cd screencloud`
     
 3. Make a build directory: <br/>
     `mkdir build` <br/>
