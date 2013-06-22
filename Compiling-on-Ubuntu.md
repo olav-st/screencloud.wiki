@@ -6,7 +6,7 @@ To compile ScreenCloud on Ubuntu, follow these instructions:
     `sudo apt-get install build-essential cmake libqxt-dev libqca2-dev libqca2-plugin-ossl libqoauth-dev libquazip0-dev libssh2-1-dev libsdl1.2-dev libsdl-mixer1.2-dev`
     
 2. Pull the ScreenCloud source code from github: <br/>
-    `git clone https://olav_st@bitbucket.org/olav_st/screencloud-app.git` <br/>
+    `git clone https://github.com/olav-st/screencloud.git` <br/>
     `cd screencloud-app`
     
 3. Make a build directory: <br/>
