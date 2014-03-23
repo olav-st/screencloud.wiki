@@ -1,5 +1,3 @@
-Compiling on Ubuntu
-====
 To compile ScreenCloud on Ubuntu, follow these instructions:
   
 1. Grab the required dependencies: <br/>
