@@ -2,7 +2,7 @@ To compile ScreenCloud on Windows, follow these instructions:
 
 1. Download and install the newest version of [MinGW](http://www.mingw.org/).
 2. Download and [compile Qt](http://qt-project.org/doc/qt-4.8/install-win.html). We cannot use the prebuilt binaries since they were built for an older version of MinGW.
-`configure -no-phonon -no-phonon-backend -no-webkit -no-qt3support -no-script -no-scripttools -nomake demos -nomake examples`
+`configure -no-phonon -no-phonon-backend -no-webkit -no-qt3support -no-script -no-scripttools -nomake demos -nomake examples -platform win32-g++`
 `mingw32-make`
 3. Download and compile Qxt. ScreenCloud only needs two modules so you can safely ignore the rest:
 `configure -nomake web -nomake sql -nomake zeroconf -nomake berkeley -nomake designer -nomake network`
