@@ -3,7 +3,7 @@ To compile ScreenCloud on Windows, follow these instructions:
 1. Download and install the newest version of [MinGW](http://www.mingw.org/) with MSYS.
 2. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need a working [Perl](http://www.perl.org/) installation.<br/>
 `tar xf openssl-1.0.1c.tar.gz #Use tar to preserve symlinks` <br/>
-`perl Configure --prefix=/c/OpenSSL shared` <br/>
+`perl Configure mingw --prefix=/c/OpenSSL shared` <br/>
 `make`<br/>
 `make install`
 3. Download and [compile Qt](http://qt-project.org/doc/qt-4.8/install-win.html). We cannot use the prebuilt binaries since they were built for an older version of MinGW.
