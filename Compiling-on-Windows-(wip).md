@@ -21,5 +21,10 @@ Note: You might run into [this issue](http://stackoverflow.com/questions/1978982
 `cmake .. -G "MinGW Makefiles" -DZLIB_INCLUDE_DIRS=<path to qt>/src/3rdparty/zlib` <br/>
 `mingw32-make` <br/>
 6. The last library we need is Python. We need to use a [patched version](https://code.google.com/p/python-a-mingw-us/) since the official one is built with MSVC.
-
-WIP..
+7. You should now be able to build ScreenCloud: <br/>
+`git clone https://github.com/olav-st/screencloud.git` <br/>
+`cd screencloud` <br/>
+`mkdir build` <br/>
+`cd build` <br/>
+`cmake ../screencloud -G "MinGW Makefiles" -DZLIB_INCLUDE_DIRS=<path to qt>/src/3rdparty/zlib` <br/>
+`mingw32-make`
