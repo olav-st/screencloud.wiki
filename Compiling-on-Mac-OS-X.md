@@ -4,4 +4,4 @@ To compile ScreenCloud on Mac OS X, follow these instructions:
 2. Download and build quazip
 3. Download and build libqxt
 
-rest is wip
+WIP..
