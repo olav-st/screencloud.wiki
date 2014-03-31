@@ -16,10 +16,11 @@ import ScreenCloud
 <a href="https://screencloud.net/img/screenshots/06ebf3d1bf606567632af51bb5b67291.png"><img align="right" alt='debug console on ubuntu' src="https://screencloud.net/img/screenshots/0f1029065c08a9401351dfedbc75df4b2.png"/></a>
 ScreenCloud comes with a built in debug console that lets you test Python code interactively. To access it, open the `Preferences` and press `Ctrl+D` on your keyboard (`Command+D` on Mac OS X). This can be useful to get information about the Python environment, e.g:
 ```python
-import sys
+import sys, ScreenCloud
 print sys.version_info #Get the Python version
 print "\n".join(sys.modules) #Show the available modules
 print "\n".join(sys.path) #Where ScreenCloud is looking for python modules
+print ScreenCloud.getPluginDir() #Where plugins are installed
 ```
 ## Files
 
