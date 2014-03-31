@@ -12,7 +12,7 @@ To compile ScreenCloud on Windows, follow these instructions:
 Add \<path to qt\>/bin to your PATH. <br/>
 Note: You might run into [this issue](http://stackoverflow.com/questions/19789821/qt-4-8-5-compile-issues-using-mingw-gcc-4-8-1).
 4. Download and compile Qxt. ScreenCloud only needs two modules so you can safely ignore the rest:
-`configure.bat -nomake web -nomake sql -nomake zeroconf -nomake berkeley -nomake designer -nomake network`
+`configure.bat -nomake web -nomake sql -nomake zeroconf -nomake berkeley -nomake designer -nomake network` <br/>
 `mingw32-make` <br/>
 `mingw32-make install`
 5. Download and compile [QuaZip](http://quazip.sourceforge.net/). <br/>
