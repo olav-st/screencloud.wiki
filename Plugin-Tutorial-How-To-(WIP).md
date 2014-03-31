@@ -35,13 +35,34 @@ The `metadata.xml` file contains basic information about the plugin, including n
 Here's an example of how it might look like:
 ```xml
 <metadata>
-    <name>Dropbox</name>
-    <shortname>dropbox</shortname>
-    <className>DropboxUploader</className>
+    <name>Example Plugin</name>
+    <shortname>example</shortname>
+    <className>ExampleUploader</className>
     <icon>icon.png</icon>
     <version>1.0</version>
 </metadata>
 ```
 
 ### main.py
-The `main.py` file is loaded and executed when ScreenCloud starts. It should contain 
+The `main.py` file is loaded and executed when ScreenCloud starts. It must contain a class with the `className` from the metadata file. The class must contain three functions that ScreenCloud will call when the plugin is used:
+
+1. `isConfigured` should return __True__ if the user has entered all the information required for uploading, otherwise it should return __False__
+2. `getFilename` should return the default filename to use. 
+3. `upload` should take two parameters, `screenshot` and `name`.
+
+```python
+import ScreenCloud
+
+class ExampleUploader():
+    def __init__(self):
+        pass
+
+    def isConfigured(self):
+        return True
+
+    def getFilename(self):
+        return ScreenCloud.formatFilename("sample filename")
+
+    def upload(self, screenshot, name):
+        return True
+```
