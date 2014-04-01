@@ -63,7 +63,8 @@ The `main.py` file is loaded and executed when ScreenCloud starts. It must conta
 
 1. `isConfigured` should return __True__ if the user has entered all the information required for uploading, otherwise it should return __False__
 2. `getFilename` should return the default filename to use. 
-3. `upload` takes two parameters, `screenshot` and `name`.
+3. `showSettingsUI` should show a settings dialog to the user. It takes one paramater: `parentWidget`
+4. `upload` takes two parameters, `screenshot` and `name`.
    - `screenshot` is a QImage containing the screenshot that should be uploaded.
    - `name` is either the value returned by `getFilename` or a name specified by the user.
 
@@ -80,6 +81,9 @@ class ExampleUploader():
 
     def getFilename(self):
         return ScreenCloud.formatFilename("sample filename")
+
+    def showSettingsUI(self, parentWidget):
+        QMessageBox.information(parentWidget, 'No Settings', 'This plugin has no settings.')
 
     def upload(self, screenshot, name):
         return True
