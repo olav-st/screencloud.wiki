@@ -59,7 +59,7 @@ Here's an example of how it might look like:
 ```
 
 ### main.py
-The `main.py` file is loaded and executed when ScreenCloud starts. It must contain a class with the `className` from the metadata file. The class must contain three functions that ScreenCloud will call when the plugin is used:
+The `main.py` file is loaded and executed when ScreenCloud starts. It must contain a class with the `className` from the metadata file. The class must contain 4 functions that ScreenCloud will call when the plugin is used:
 
 1. `isConfigured` should return __True__ if the user has entered all the information required for uploading, otherwise it should return __False__
 2. `getFilename` should return the default filename to use. 
