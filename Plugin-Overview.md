@@ -80,7 +80,7 @@ class ExampleUploader():
         return True
 
     def getFilename(self):
-        return ScreenCloud.formatFilename("sample filename")
+        return ScreenCloud.formatFilename('sample filename')
 
     def showSettingsUI(self, parentWidget):
         QMessageBox.information(parentWidget, 'No Settings', 'This plugin has no settings.')
