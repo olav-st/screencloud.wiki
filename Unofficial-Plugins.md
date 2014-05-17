@@ -1,0 +1,3 @@
+* [NoelShack](https://github.com/noelprint/noelshack-screencloud) - Upload screenshots to NoelShack.
+* [URL Token Upload](https://github.com/SobanVuex/screencloud-tokenupload) - Store (and process) screenshots on a private endpoint.
+* [Zapier](https://github.com/mikeknoop/zapier-screencloud) (OUTDATED) - Send images to a Zapier webhook URL.
