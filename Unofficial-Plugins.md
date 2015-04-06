@@ -4,3 +4,4 @@ A quick list of "unofficial" plugins for ScreenCloud. Feel free to contribute to
 * [URL Token Upload](https://github.com/SobanVuex/screencloud-tokenupload) - Store (and process) screenshots on a private endpoint.
 * [Zapier](https://github.com/mikeknoop/zapier-screencloud) (OUTDATED) - Send images to a Zapier webhook URL.
 * [Lutim](https://github.com/Thor77/screencloud-lutim) - Upload images to a [Lutim](https://github.com/ldidry/lutim)-Instance
+* [YASCP](https://github.com/kacpersaw/yascp) - Upload images to your ftp/sftp server with additional dirs (year/month/day) and unique name.
