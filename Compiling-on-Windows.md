@@ -3,11 +3,11 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 ### MSVC
 1. Download and install Visual Studio.
 2. Download and install Qt. Choose the MSVC precompiled libraries.
-3. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need a working [Perl](http://www.perl.org/) installation. Extract the files in a way that preserves symlinks. Enter the following commands in a Visual Studio command prompt: <br/>
-`perl Configure VC-WIN32 --prefix=/c/OpenSSL shared` <br/>
-`ms\do_ms` <br/>
-`nmake -f ms\nt.mak` <br/> 
-`nmake -f ms\nt.mak install` <br/>
+3. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need a working installation of [Perl](http://www.perl.org/) and NASM. Extract the files in a way that preserves symlinks. Enter the following commands in a Visual Studio command prompt: <br/>
+`perl Configure VC-WIN32 --prefix=/c/OpenSSL` <br/>
+`ms\do_nasm` <br/>
+`nmake -f ms\ntdll.mak` <br/> 
+`nmake -f ms\ntdll.mak install` <br/>
 
 WIP...
 
