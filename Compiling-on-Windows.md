@@ -1,4 +1,18 @@
-To compile ScreenCloud on Windows, follow these instructions:
+You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step instructions for both compilers are given below:
+
+### MSVC
+1. Download and install Visual Studio.
+2. Download and install Qt. Choose the MSVC precompiled libraries.
+3. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need a working [Perl](http://www.perl.org/) installation. Extract the files in a way that preserves symlinks. Enter the following commands in a Visual Studio command prompt: <br/>
+`perl Configure VC-WIN32 --prefix=/c/OpenSSL shared` <br/>
+`ms\do_ms` <br/>
+`nmake -f ms\nt.mak` <br/> 
+`nmake -f ms\nt.mak install` <br/>
+
+WIP...
+
+
+### MinGW
 
 1. Download and install the newest version of [MinGW](http://www.mingw.org/) with MSYS.
 2. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need a working [Perl](http://www.perl.org/) installation. Run these commands from an **MSYS shell**: <br/>
@@ -7,7 +21,7 @@ To compile ScreenCloud on Windows, follow these instructions:
 `make`<br/>
 `make install`
 3. Download and [compile Qt](http://qt-project.org/doc/qt-4.8/install-win.html). We cannot use the prebuilt binaries since they were built for an older version of MinGW. <br/>
-`configure.exe -platform win32-g++ -no-phonon -no-phonon-backend -no-webkit -no-qt3support -no-script -no-scripttools -nomake demos -nomake examples -openssl -I C:/OpenSSL/include`
+`configure.exe -platform win32-g++ -no-phonon -no-phonon-backend -no-webkit -no-qt3support -no-script -no-scripttools -nomake demos -nomake examples -openssl -I C:/OpenSSL/include` <br/>
 `mingw32-make` <br/>
 Add \<path to qt\>/bin to your PATH. <br/>
 Note: You might run into [this issue](http://stackoverflow.com/questions/19789821/qt-4-8-5-compile-issues-using-mingw-gcc-4-8-1).
