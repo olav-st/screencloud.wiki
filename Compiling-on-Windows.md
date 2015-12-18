@@ -9,6 +9,9 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `nmake -f ms\ntdll.mak` <br/> 
 `nmake -f ms\ntdll.mak install` <br/>
 
+4. Download and build [zlib](http://www.zlib.net/): <br/>
+`nmake -f win32\Makefile.msc` <br/>
+
 4. Download and compile [QuaZip](http://quazip.sourceforge.net/). <br/>
 `mkdir build` <br/>
 `cd build` <br/>
