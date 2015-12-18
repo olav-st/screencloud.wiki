@@ -12,8 +12,9 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 4. Download and compile [QuaZip](http://quazip.sourceforge.net/). <br/>
 `mkdir build` <br/>
 `cd build` <br/>
-`cmake .. -G "NMake Makefiles" -DCMAKE_PREFIX_PATH=<path to qt>\lib\cmake -DZLIB_INCLUDE_DIRS=<path to qt>/src/3rdparty/zlib` <br/>
-`mingw32-make` <br/>
+`cmake .. -G "NMake Makefiles" -DCMAKE_PREFIX_PATH=<path to qt>\lib\cmake -DZLIB_INCLUDE_DIRS=<path to qt>/include/QtZlib` <br/>
+`nmake` <br/>
+`nmake install` <br/>
 
 WIP...
 
