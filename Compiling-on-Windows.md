@@ -2,7 +2,7 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 
 ### MSVC (Qt5)
 1. Download and install Visual Studio.
-2. Download and install Qt. Choose the MSVC precompiled libraries.
+2. Download and install Python 3.
 3. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need working installations of [Perl](http://www.perl.org/) and [NASM](http://www.nasm.us/) added to your PATH. Extract the files in a way that preserves symlinks. Enter the following commands in a **Visual Studio command prompt**:  
 `perl Configure VC-WIN32 --prefix=C:\OpenSSL`  
 `ms\do_nasm`  
@@ -23,13 +23,12 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `nmake`  
 `nmake install`  
 
-7. The last library we need is Python. 
-8. You should now be able to build ScreenCloud:  
+7. You should now be able to build ScreenCloud:  
 `git clone https://github.com/olav-st/screencloud.git`  
 `cd screencloud`  
 `mkdir build`  
 `cd build`  
-`cmake ../screencloud -G "NMake Makefiles" -DZLIB_INCLUDE_DIRS=<path to qt>/include/QtZlib`  
+`cmake ../screencloud -G "NMake Makefiles" -DZLIB_INCLUDE_DIRS=<path to zlib>`  
 `nmake`
 
 
