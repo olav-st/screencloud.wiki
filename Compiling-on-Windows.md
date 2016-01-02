@@ -23,10 +23,10 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `nmake`  
 `nmake install`  
 
-7. Download and compile [PythonQt](http://pythonqt.sourceforge.net/). We'll use [a fork](https://github.com/Orochimarufan/PythonQt) that makes it easier to compile with qt5 and python 3.
+7. Download and compile [PythonQt](http://pythonqt.sourceforge.net/). We'll use [a fork](https://github.com/Orochimarufan/PythonQt) that makes it easier to compile with qt5 and python 3.  
 `git clone https://github.com/Orochimarufan/PythonQt`  
 `cd PythonQt/build`  
-`cmake ..`  
+`cmake .. -DBUILD_SHARED_LIBS=ON -DPythonQt_Python3=ON`  
 `nmake` 
 `nmake install`
 
