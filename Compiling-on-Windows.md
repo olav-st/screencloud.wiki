@@ -24,8 +24,7 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `nmake install`  
 
 7. You should now be able to build ScreenCloud:  
-`git clone https://github.com/olav-st/screencloud.git`  
-`cd screencloud`  
+`git clone https://github.com/olav-st/screencloud.git`   
 `mkdir build`  
 `cd build`  
 `cmake ../screencloud -G "NMake Makefiles" -DZLIB_INCLUDE_DIRS=<path to zlib>`  
@@ -56,8 +55,7 @@ Note: You might run into [this issue](http://stackoverflow.com/questions/1978982
 `mingw32-make`  
 6. The last library we need is Python. We need to use a [patched version](https://code.google.com/p/python-a-mingw-us/) since the official one is built with MSVC.
 7. You should now be able to build ScreenCloud:  
-`git clone https://github.com/olav-st/screencloud.git`  
-`cd screencloud`  
+`git clone https://github.com/olav-st/screencloud.git`   
 `mkdir build`  
 `cd build`  
 `cmake ../screencloud -G "MinGW Makefiles" -DZLIB_INCLUDE_DIRS=<path to qt>/src/3rdparty/zlib`  
