@@ -12,7 +12,7 @@ To compile ScreenCloud on Ubuntu, follow these instructions:
     `cd build`
     
 4. Generate a Makefile using CMake. You'll have to set the correct QMake executable since ScreenCloud uses Qt4. <br/>
-    `cmake ../screencloud -DQT_QMAKE_EXECUTABLE=/usr/bin/qmake-qt4`
+    `cmake .. -DQT_QMAKE_EXECUTABLE=/usr/bin/qmake-qt4`
     
 5. You should now be able to build ScreenCloud by simply doing: <br/>
 `make`
