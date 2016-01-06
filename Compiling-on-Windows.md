@@ -9,7 +9,7 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `nmake -f ms\ntdll.mak`  
 `nmake -f ms\ntdll.mak install`  
 
-4. Download and [compile Qt](http://doc.qt.io/qt-5/windows-building.html). As of right now there are no prebuilt libraries for Visual Studio 2015. Follow [these steps9](http://pempek.net/articles/2015/10/18/compiling-qt-5-5-1-with-visual-studio-2015/) if you're going to use Qt 5.5.1.
+4. Download and [compile Qt](http://doc.qt.io/qt-5/windows-building.html). As of right now there are no prebuilt libraries for Visual Studio 2015. Follow [these steps](http://pempek.net/articles/2015/10/18/compiling-qt-5-5-1-with-visual-studio-2015/) if you're going to use Qt 5.5.1.
 
 5. Download and build [zlib](http://www.zlib.net/):  
 `nmake -f win32\Makefile.msc`  
