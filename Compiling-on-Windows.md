@@ -26,7 +26,7 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `set PYTHON_PATH=c:\Python35`  
 `set PYTHON_LIB=c:\Python35\libs`  
 `qmake`  
-`nmake` 
+`nmake`  
 `nmake install`  
 
 8. You should now be able to build ScreenCloud:  
