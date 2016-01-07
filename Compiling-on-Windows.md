@@ -14,17 +14,18 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 5. Download and build [zlib](http://www.zlib.net/):  
 `nmake -f win32\Makefile.msc`  
 
-6. Download and compile [QuaZip](http://quazip.sourceforge.net/). We need to pass some extra paramsto cmake because of a bug in the 0.7 version (has been fixed upstream). 
+6. Download and compile [QuaZip](http://quazip.sourceforge.net/). We need to pass some extra paramsto cmake because of a bug in the 0.7 version (has been fixed upstream).  
 `mkdir build`  
 `cd build`  
 `cmake .. -G "NMake Makefiles" -DCMAKE_PREFIX_PATH=<path to qt>\qtbase\lib\cmake -DZLIB_INCLUDE_DIRS=<path to zlib> -DZLIB_LIBRARIES=<path to zlib>\zdll.lib -DQT_QTCORE_LIBRARY=<path to qt>\qtbase\lib\Qt5Core.lib`  
 `nmake`  
 `nmake install`  
 
-7. Download and compile [PythonQt](http://pythonqt.sourceforge.net/). We'll use [a fork](https://github.com/Orochimarufan/PythonQt) that makes it easier to compile with qt5 and python 3.  
-`git clone https://github.com/Orochimarufan/PythonQt`  
-`cd PythonQt/build`  
-`cmake .. -G "NMake Makefiles" -DBUILD_SHARED_LIBS=ON -DPythonQt_Python3=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=<path to qt>\qtbase\lib\cmake -DPYTHON_EXECUTABLE=<path to python3>\python.exe`  
+7. Download and compile [PythonQt](http://pythonqt.sourceforge.net/). We'll use qmake since cmake builds dosen't work properly with qt5 yet (as of PythonQt 3.0). First, edit `build/python.prf` to use the python version you installed earlier.  
+`cd PythonQt3.0`  
+`set PYTHON_PATH=c:\Python35`  
+`set PYTHON_LIB=c:\Python35\libs`  
+`qmake`  
 `nmake` 
 `nmake install`
 
