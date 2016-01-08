@@ -33,7 +33,7 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `git clone https://github.com/olav-st/screencloud.git`   
 `mkdir build`  
 `cd build`  
-`cmake ..-G "NMake Makefiles" -DCMAKE_PREFIX_PATH=<path to qt>\lib\cmake -DZLIB_INCLUDE_DIRS=<path to zlib>`  
+`cmake .. -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=<path to qt>\lib\cmake -DZLIB_INCLUDE_DIRS=<path to zlib> -DPYTHON_EXECUTABLE=<path to python>\python.exe -DQUAZIP_INCLUDE_DIR=<path to quazip>\include\quazip -DQUAZIP_LIBRARY=<path to quazip>\lib\quazip.lib -DPYTHONQT_INCLUDE_DIR=<path to pythonqt>\src -DPYTHONQT_LIBRARY=<path to pythonqt>\lib\PythonQt.lib -DPYTHONQT_QTALL_INCLUDE_DIR=<path to pythonqt>\extensions\PythonQt_QtAll -DPYTHONQT_QTALL_LIBRARY=<path to pythonqt>\lib\PythonQt_QtAll.lib`  
 `nmake`
 
 ### MinGW (Qt4)
