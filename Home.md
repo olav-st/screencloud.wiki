@@ -1,6 +1,6 @@
 ###Compiling
 * [Compiling on Ubuntu](https://github.com/olav-st/screencloud/wiki/Compiling-on-Ubuntu) 
-* [Compiling on Mac OS X (WIP)](https://github.com/olav-st/screencloud/wiki/Compiling-on-Mac-OS-X)
+* [Compiling on Mac OS X](https://github.com/olav-st/screencloud/wiki/Compiling-on-Mac-OS-X)
 * [Compiling on Windows](https://github.com/olav-st/screencloud/wiki/Compiling-on-Windows)
 
 ###Plugins
