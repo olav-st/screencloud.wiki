@@ -65,3 +65,12 @@ Note: You might run into [this issue](http://stackoverflow.com/questions/1978982
 `cd build`  
 `cmake ../screencloud -G "MinGW Makefiles" -DZLIB_INCLUDE_DIRS=<path to qt>/src/3rdparty/zlib`  
 `mingw32-make`
+
+
+Note: You might run into this warning:
+```
+CMake Warning at CMakeLists.txt:23 (MESSAGE):
+  ScreenCloud API keys not set, you won't be able to use the client with
+  screencloud.net.  (You'll still be able to compile)
+```
+To use your self-compiled version with screencloud.net, you'll need to get a set of API keys [here.](https://screencloud.net/oauth/register)
