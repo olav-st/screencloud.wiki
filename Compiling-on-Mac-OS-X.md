@@ -2,19 +2,23 @@ To compile ScreenCloud on Mac OS X, follow these instructions:
 
 1. Download and install [Qt 5](http://qt-project.org). 
 2. Download and install [Python 3](http://python.org).
-3. Download and build [QuaZip](http://quazip.sourceforge.net/). We need to pass some extra paramsto cmake because of a bug in the 0.7 version (has been fixed upstream).  
+3. Patch `pyport.h` to avoid compiler errors later on.  
+`cd /Library/Frameworks/Python.framework/Versions/3.5/Headers`  
+`sudo cp pyport.h pyport.h.bak`  
+`curl https://trac.macports.org/raw-attachment/ticket/44288/patch-Include-pyport.h.diff | sudo patch pyport.h`  
+4. Download and build [QuaZip](http://quazip.sourceforge.net/). We need to pass some extra paramsto cmake because of a bug in the 0.7 version (has been fixed upstream).  
 `mkdir build`  
 `cd build`  
 `cmake .. -DCMAKE_PREFIX_PATH=<path to qt>/lib/cmake -DQT_QTCORE_LIBRARY=<path to qt>/lib/QtCore.framework`
 `make`  
 `sudo make install`  
-4. Download and build [PythonQt](http://pythonqt.sourceforge.net/). We'll use qmake since cmake builds dosen't work properly with qt5 yet (as of PythonQt 3.0). First, edit `build/python.prf` to use the python version you installed earlier.  
+5. Download and build [PythonQt](http://pythonqt.sourceforge.net/). We'll use qmake since cmake builds dosen't work properly with qt5 yet (as of PythonQt 3.0). First, edit `build/python.prf` to use the python version you installed earlier.  
 `cd PythonQt3.0`  
 `qmake CONFIG+=debug_and_release`  
 `make all`  
 `sudo make install`  
 
-5. You should now be able to build ScreenCloud:  
+6. You should now be able to build ScreenCloud:  
 `git clone https://github.com/olav-st/screencloud.git`   
 `mkdir screencloud/build`  
 `cd screencloud/build`  
