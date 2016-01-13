@@ -36,6 +36,15 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `cmake .. -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=<path to qt>\lib\cmake -DZLIB_INCLUDE_DIRS=<path to zlib> -DPYTHON_EXECUTABLE=<path to python>\python.exe -DQUAZIP_INCLUDE_DIR=<path to quazip>\include\quazip -DQUAZIP_LIBRARY=<path to quazip>\lib\quazip.lib -DPYTHONQT_INCLUDE_DIR=<path to pythonqt>\src -DPYTHONQT_LIBRARY=<path to pythonqt>\lib\PythonQt.lib -DPYTHONQT_QTALL_INCLUDE_DIR=<path to pythonqt>\extensions\PythonQt_QtAll -DPYTHONQT_QTALL_LIBRARY=<path to pythonqt>\lib\PythonQt_QtAll.lib`  
 `nmake`
 
+
+Note: You might run into this warning:
+```
+CMake Warning at CMakeLists.txt:23 (MESSAGE):
+  ScreenCloud API keys not set, you won't be able to use the client with
+  screencloud.net.  (You'll still be able to compile)
+```
+To use your self-compiled version with screencloud.net, you'll need to get a set of API keys [here.](https://screencloud.net/oauth/register)
+
 ### MinGW (Qt4)
 
 1. Download and install the newest version of [MinGW](http://www.mingw.org/) with MSYS.
