@@ -13,7 +13,12 @@ To compile ScreenCloud on Mac OS X, follow these instructions:
 `make all`  
 `sudo make install`  
 
-6. You should now be able to build ScreenCloud:  
+4. Patch pyport.h to avoid compiler errors later on.
+cd <path to python headers>
+sudo cp pyport.h pyport.h.bak
+curl https://trac.macports.org/raw-attachment/ticket/44288/patch-Include-pyport.h.diff | sudo patch pyport.h
+
+5. You should now be able to build ScreenCloud:  
 `git clone https://github.com/olav-st/screencloud.git`   
 `mkdir screencloud/build`  
 `cd screencloud/build`  
