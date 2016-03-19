@@ -6,3 +6,4 @@ A quick list of "unofficial" plugins for ScreenCloud. Feel free to contribute to
 * [Lutim](https://github.com/Thor77/screencloud-lutim) - Upload images to a [Lutim](https://github.com/ldidry/lutim)-Instance
 * [YASCP](https://github.com/kacpersaw/yascp) - Upload images to your ftp/sftp server with additional dirs (year/month/day) and unique name.
 * [Uguu.se](https://github.com/SkyzohKey/ScreenCloud-Uguu/) (API Updated) - Upload images to [Uguu.se](http://uguu.se).
+* [OwnCloud](https://github.com/Section214/screencloud-owncloud) - Upload screenshots to your [OwnCloud](http://owncloud.org) instance.
