@@ -2,7 +2,7 @@ To compile ScreenCloud on Ubuntu, follow these instructions:
 
 ### Using Qt5
 1. Grab the required dependencies: <br/>
-    `sudo apt-get install git build-essential cmake libqt5x11extras5-dev libquazip5-dev libpythonqt-dev python3-dev`
+    `sudo apt-get install git build-essential cmake libqt5svg5-dev libqt5x11extras5-dev qtmultimedia5-dev libquazip5-dev libpythonqt-dev python3-dev`
     
 2. Pull the ScreenCloud source code from github: <br/>
     `git clone https://github.com/olav-st/screencloud.git` <br/>
