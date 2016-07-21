@@ -9,17 +9,18 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 `nmake -f ms\ntdll.mak`  
 `nmake -f ms\ntdll.mak install`  
 
-4. Download and [compile Qt](http://doc.qt.io/qt-5/windows-building.html). As of right now there are no prebuilt libraries for Visual Studio 2015. Follow [these steps](http://pempek.net/articles/2015/10/18/compiling-qt-5-5-1-with-visual-studio-2015/) if you're going to use Qt 5.5.1. Make sure Python, Perl, Ruby, Cygwin and Qt\gnuwin32\bin is in your PATH. Adding `-opengl dynamic` and `-openssl -I C:/OpenSSL/include` to the configure params in the .bat files is a good idea to avoid issues later on with PythonQt.
+4. _UPDATE: Prebuilt libraries are now available and can be used instead. You may therefore skip this step and install Qt from [qt.io](http://qt.io)._ Download and [compile Qt](http://doc.qt.io/qt-5/windows-building.html). As of right now there are no prebuilt libraries for Visual Studio 2015. Follow [these steps](http://pempek.net/articles/2015/10/18/compiling-qt-5-5-1-with-visual-studio-2015/) if you're going to use Qt 5.5.1. Make sure Python, Perl, Ruby, Cygwin and Qt\gnuwin32\bin is in your PATH. Adding `-opengl dynamic` and `-openssl -I C:/OpenSSL/include` to the configure params in the .bat files is a good idea to avoid issues later on with PythonQt.
 
 5. Download and build [zlib](http://www.zlib.net/):  
 `nmake -f win32\Makefile.msc`  
 
-6. Download and compile [QuaZip](http://quazip.sourceforge.net/). We need to pass some extra params to cmake because of a bug in the 0.7 version (has been fixed upstream).  
+6. Download and compile [QuaZip](http://quazip.sourceforge.net/). We need to pass some extra params to cmake because of a bug in the 0.7 version (has been fixed upstream). If you get linker errors, try removing the line with SET(ZLIB_LIBRARIES "") in CMakeLists.txt.  
 `mkdir build`  
 `cd build`  
 `cmake .. -G "NMake Makefiles" -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=<path to qt>\lib\cmake -DZLIB_INCLUDE_DIRS=<path to zlib> -DZLIB_LIBRARIES=<path to zlib>\zdll.lib -DQT_QTCORE_LIBRARY=<path to qt>\lib\Qt5Core.lib`  
 `nmake`  
-`nmake install`  
+`nmake install` 
+
 
 7. Download and compile [PythonQt](http://pythonqt.sourceforge.net/). We'll use qmake since cmake builds dosen't work properly with qt5 yet (as of PythonQt 3.0). First, edit `build/python.prf` to use the python version you installed earlier. If you run into problems with opengl, either re-run the generator, or compile Qt with Opengl support. 
 `cd PythonQt3.0`  
