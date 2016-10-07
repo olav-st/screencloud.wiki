@@ -41,7 +41,7 @@ print ScreenCloud.getPluginDir() #Where plugins are installed
 ```
 Linux: ~/.local/share/data/screencloud/ScreenCloud/plugins/
 Mac OS X: ~/Library/Application Support/screencloud/ScreenCloud/plugins
-Windows: %localappdata%\screencloud\ScreenCloud\plugins
+Windows: %appdata%\screencloud\ScreenCloud\plugins
 ```
 Each plugin has its own subdirectory in the plugin folder. The name of the directory should not contain spaces or special characters and it must match the `shortname` specified in `metadata.xml`.
 
