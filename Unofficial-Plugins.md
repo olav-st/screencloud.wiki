@@ -7,3 +7,4 @@ A quick list of "unofficial" plugins for ScreenCloud. Feel free to contribute to
 * [YASCP](https://github.com/kacpersaw/yascp) - Upload images to your ftp/sftp server with additional dirs (year/month/day) and unique name.
 * [Uguu.se](https://github.com/SkyzohKey/ScreenCloud-Uguu/) (API Updated) - Upload images to [Uguu.se](http://uguu.se).
 * [OwnCloud](https://github.com/Section214/screencloud-owncloud) - Upload screenshots to your [OwnCloud](http://owncloud.org) instance.
+* [Caddy](https://github.com/p3lim/screencloud-caddy) - Upload screenshots to any [Caddy](https://caddyserver.com/) hosted website with the [upload extension](https://caddyserver.com/docs/upload)
