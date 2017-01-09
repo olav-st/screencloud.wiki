@@ -20,7 +20,7 @@ QMessageBox.information(parentWidget, 'This is a Message Box', 'Sample Text.')
 Documentation and examples for PythonQt is availalbe [here](http://pythonqt.sourceforge.net/).
 
 ### The ScreenCloud Module
-ScreenCloud includes a python [module](https://github.com/olav-st/screencloud/blob/master/screencloud/res/modules/ScreenCloud.py) that lets plugins interact with the main application. It also provides a few convenience methods.
+ScreenCloud includes a python [module](https://github.com/olav-st/screencloud/blob/master/res/modules/ScreenCloud.py) that lets plugins interact with the main application. It also provides a few convenience methods.
 ```python
 import ScreenCloud
 ```
