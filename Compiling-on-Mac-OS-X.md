@@ -4,7 +4,7 @@ To compile ScreenCloud on Mac OS X, follow these instructions:
 2. Download and build [QuaZip](http://quazip.sourceforge.net/). We need to pass some extra paramsto cmake because of a bug in the 0.7 version (has been fixed upstream).  
 `mkdir build`  
 `cd build`  
-`cmake .. -DCMAKE_PREFIX_PATH=<path to qt>/lib/cmake -DQT_QTCORE_LIBRARY=<path to qt>/lib/QtCore.framework`
+`cmake .. -DCMAKE_PREFIX_PATH=<path to qt>/lib/cmake -DQT_QTCORE_LIBRARY=<path to qt>/lib/QtCore.framework`  
 `make`  
 `sudo make install`  
 3. Download and build [PythonQt](http://pythonqt.sourceforge.net/). We'll use qmake since cmake builds dosen't work properly with qt5 yet (as of PythonQt 3.0). First, edit `build/python.prf` to use the correct python version. (Mac OS X ships with python 2.7 at the time of writing.)  
