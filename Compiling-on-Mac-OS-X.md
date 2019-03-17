@@ -24,12 +24,3 @@ To compile ScreenCloud on Mac OS X, follow these instructions:
 `cd screencloud/build`  
 `cmake .. -DCMAKE_BUILD_TYPE=Release -DPYTHON_USE_PYTHON3=OFF -DCMAKE_BUILD_TYPE=Release -DCMAKE_PREFIX_PATH=<path to qt>/lib/cmake -DPYTHONQT_INCLUDE_DIR=<path to pythonqt>/src -DPYTHONQT_LIBRARY=<path to pythonqt>/lib/libPythonQt.dylib -DPYTHONQT_QTALL_INCLUDE_DIR=<path to pythonqt>/extensions/PythonQt_QtAll -DPYTHONQT_QTALL_LIBRARY=<path to pythonqt>/lib/libPythonQt_QtAll.dylib`  
 `make`
-
-
-Note: You might run into this warning:
-```
-CMake Warning at CMakeLists.txt:23 (MESSAGE):
-  ScreenCloud API keys not set, you won't be able to use the client with
-  screencloud.net.  (You'll still be able to compile)
-```
-To use your self-compiled version with screencloud.net, you'll need to get a set of API keys [here.](https://screencloud.net/oauth/register)
