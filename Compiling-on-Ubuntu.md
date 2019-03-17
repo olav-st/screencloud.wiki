@@ -18,15 +18,6 @@ To compile ScreenCloud on Ubuntu, follow these instructions:
 5. You should now be able to build ScreenCloud by simply doing: <br/>
 `make`
 
-
-Note: You might run into this warning:
-```
-CMake Warning at CMakeLists.txt:23 (MESSAGE):
-  ScreenCloud API keys not set, you won't be able to use the client with
-  screencloud.net.  (You'll still be able to compile)
-```
-To use your self-compiled version with screencloud.net, you'll need to get a set of API keys [here.](https://screencloud.net/oauth/register)
-
 ### Using Qt4 (old way)
 1. Grab the required dependencies: <br/>
     `sudo apt-get install git build-essential cmake libqxt-dev libquazip-dev qtmobility-dev python2.7-dev`
@@ -44,12 +35,3 @@ To use your self-compiled version with screencloud.net, you'll need to get a set
     
 5. You should now be able to build ScreenCloud by simply doing: <br/>
 `make`
-
-
-Note: You might run into this warning:
-```
-CMake Warning at CMakeLists.txt:23 (MESSAGE):
-  ScreenCloud API keys not set, you won't be able to use the client with
-  screencloud.net.  (You'll still be able to compile)
-```
-To use your self-compiled version with screencloud.net, you'll need to get a set of API keys [here.](https://screencloud.net/oauth/register)
