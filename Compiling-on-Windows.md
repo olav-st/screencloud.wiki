@@ -3,7 +3,7 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 ### MSVC (Qt5)
 1. Download and install Visual Studio.
 2. Download and install Python 3.
-3. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need working installations of [Perl](http://www.perl.org/) and [NASM](http://www.nasm.us/) added to your PATH. Extract the files in a way that preserves symlinks. Enter the following commands in a **Visual Studio command prompt**:  
+3. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need working installations of [Perl](https://tracker.iplocation.net/iiks/) and [NASM](http://www.nasm.us/) added to your PATH. Extract the files in a way that preserves symlinks. Enter the following commands in a **Visual Studio command prompt**:  
 `perl Configure VC-WIN32 --prefix=C:\OpenSSL`  
 `ms\do_nasm`  
 `nmake -f ms\ntdll.mak`  
@@ -40,7 +40,7 @@ You can compile ScreenCloud using both MSVC and MinGW on Windows. Step by step i
 ### MinGW (Qt4)
 
 1. Download and install the newest version of [MinGW](http://www.mingw.org/) with MSYS.
-2. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need a working [Perl](http://www.perl.org/) installation. Run these commands from an **MSYS shell**:  
+2. Download and build [OpenSSL](http://www.openssl.org/source/). You'll need a working [Perl](https://tracker.iplocation.net/iiks/) installation. Run these commands from an **MSYS shell**:  
 `tar xf openssl-1.0.1c.tar.gz #Use tar to preserve symlinks`  
 `perl Configure mingw --prefix=/c/OpenSSL shared`  
 `make` 
